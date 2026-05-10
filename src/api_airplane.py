@@ -26,7 +26,15 @@ class ApiDataAirplane(ApiAdapter):
 
         return self.aeroplanes
 
-#
+    def get_airplanes_list(self):
+        airplanes_list = []
+        for airplane in self.aeroplanes['states']:
+            airplanes_list.append(airplane)
+        return airplanes_list
+
+
+
 # api = ApiDataAirplane('Switzerland')
 # print(api.get_data())
+# print(api.get_airplanes_list())
 
