@@ -1,6 +1,7 @@
 class AirplaneData():
     """Класс информации о самолёте"""
-    def __init__(self, country_of_registration, call_sign, ground_speed, altitude, on_ground_status):
+    def __init__(self, id, country_of_registration, call_sign, ground_speed, altitude, on_ground_status):
+        self.__id = id
         self.__country_of_registration = country_of_registration
         self.__call_sign = call_sign
         self.__ground_speed = ground_speed
@@ -47,9 +48,13 @@ class AirplaneData():
     def country_of_registration(self):
         return self.__country_of_registration
 
+    @property
+    def id(self):
+        return self.__id
+
 
     def airplane_to_dict(self):
-        airplane_dict = {'call_sign': self.__call_sign, 'registration country': self.__country_of_registration, 'flight_parameters':{'ground_speed': self.__ground_speed,'altitude': self.__altitude, 'on_ground_status': self.__on_ground_status}}
+        airplane_dict = {'ID': self.__id, 'call_sign': self.__call_sign, 'registration country': self.__country_of_registration, 'flight_parameters':{'ground_speed': self.__ground_speed,'altitude': self.__altitude, 'on_ground_status': self.__on_ground_status}}
         return airplane_dict
 
 

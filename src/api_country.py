@@ -7,7 +7,7 @@ class ApiDataCountry(ApiAdapter):
 
     def __init__(self, country: str) -> None:
         self.openstreetmap_url = 'https://nominatim.openstreetmap.org/search'
-        self.country = country
+        self.country = country.lower()
 
     def get_data(self) -> list:
         headers_nominatim = {

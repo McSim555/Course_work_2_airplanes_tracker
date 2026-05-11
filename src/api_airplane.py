@@ -32,9 +32,36 @@ class ApiDataAirplane(ApiAdapter):
             airplanes_list.append(airplane)
         return airplanes_list
 
+    def info_airplanes_list_limited(self):
+        airplanes_list_limited = []
+        for airplane in self.aeroplanes['states']:
+            airplane_dict = {
+                'ID': airplane[0],
+                'call_sign': airplane[1],
+                'registration country': airplane[2],
+                'flight_parameters': {
+                    'ground_speed': airplane[9],
+                    'altitude': airplane[-4],
+                    'on_ground_status': airplane[8]}
+            }
+            airplanes_list_limited.append(airplane_dict)
+        return airplanes_list_limited
+
+    def get_airplane_from_list(self, ID):
+        airplane_list_of_dicts = self.info_airplanes_list_limited()
+        try:
+            for airplane in airplane_list_of_dicts:
+                if airplane['ID'] == ID:
+                    return airplane
+                else:
+                    raise ValueError(f'Airplane with call_sign {ID} not found')
+        except ValueError as e:
+            print(e)
+            return {}
 
 
 # api = ApiDataAirplane('Switzerland')
-# print(api.get_data())
-# print(api.get_airplanes_list())
+# api.get_data()
+# print(api.info_airplanes_list_limited())
+# # print(api.get_airplane_from_list('EWG48K  '))
 
