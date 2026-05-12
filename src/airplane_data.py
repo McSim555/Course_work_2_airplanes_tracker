@@ -14,16 +14,22 @@ class AirplaneData():
         else:
             if self.__on_ground_status is False and other.__on_ground_status is False:
                 if self.__ground_speed > other.__ground_speed:
+                    print(f'Самолёт с бОльшей скоростью ID: {self.__id}')
                     return [self]
                 elif self.__ground_speed < other.__ground_speed:
+                    print(f'Самолёт с бОльшей скоростью ID: {other.__id}')
                     return [other]
                 else:
+                    print(f'Самолёты имеют одинаковую скорость')
                     return [self, other]
             elif self.__on_ground_status is True and other.__on_ground_status is False:
+                print(f'Самолёт с бОльшей скоростью ID: {other.__id}')
                 return [other]
             elif self.__on_ground_status is False and other.__on_ground_status is True:
+                print(f'Самолёт с бОльшей скоростью ID: {self.__id}')
                 return [self]
             else:
+                print('Самолёты на земле')
                 return [self, other]
 
     def altitude_comparison(self, other):
@@ -31,10 +37,13 @@ class AirplaneData():
             raise ValueError("Для сравнения нужны объекты одного класса AirplaneData")
         else:
             if self.__altitude > other.__altitude:
+                print(f'Самолёт с бОльшей высотой ID: {self.__id}')
                 return [self]
             elif self.__altitude < other.__altitude:
+                print(f'Самолёт с бОльшей высотой ID: {other.__id}')
                 return [other]
             else:
+                print('Самолёты на одинаковой высоте')
                 return [self, other]
     @property
     def on_ground_status(self):
@@ -54,7 +63,7 @@ class AirplaneData():
 
 
     def airplane_to_dict(self):
-        airplane_dict = {'ID': self.__id, 'call_sign': self.__call_sign, 'registration country': self.__country_of_registration, 'flight_parameters':{'ground_speed': self.__ground_speed,'altitude': self.__altitude, 'on_ground_status': self.__on_ground_status}}
+        airplane_dict = {'ID': self.__id, 'call_sign': self.__call_sign, 'registration_country': self.__country_of_registration, 'flight_parameters':{'ground_speed': self.__ground_speed,'altitude': self.__altitude, 'on_ground_status': self.__on_ground_status}}
         return airplane_dict
 
 

@@ -38,7 +38,7 @@ class ApiDataAirplane(ApiAdapter):
             airplane_dict = {
                 'ID': airplane[0],
                 'call_sign': airplane[1],
-                'registration country': airplane[2],
+                'registration_country': airplane[2],
                 'flight_parameters': {
                     'ground_speed': airplane[9],
                     'altitude': airplane[-4],

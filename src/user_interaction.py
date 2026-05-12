@@ -1,6 +1,19 @@
 from src.api_airplane import ApiDataAirplane
-from src.json_file_work import JsonFileWork
 import sys
+import os
+
+def path_to_json(path_to_file='data/json_airplanes.json'):
+    yes_no = input(f'Путь к файлу JSON по умолчанию: {path_to_file}. Если хотите его изменить введите y ').lower()
+    if yes_no == 'y':
+        path_to_file = input('Введите путь к месту хранения файла JSON: ').strip()
+
+    return path_to_file
+
+    # if os.path.exists(path_to_file):
+    #     return path_to_file
+    # else:
+    #     print('Адрес хранения не идентифицирован, введите адрес еще раз')
+    #     sys.exit()
 
 
 def airplanes_in_country() -> list:
@@ -33,16 +46,22 @@ def sorted_by_altitude(airplanes_in_country_space) -> list:
     return sorted_altitude
 
 def top_n_airplanes_speed(airplanes_country) -> list:
-    top_n = int(input("Введите количество самолетов для вывода в топ N по скорости: "))
-    top_n_speed = sorted_by_speed(airplanes_country)[:top_n]
-    print(f'Топ {top_n} самолётов по скорости: {top_n_speed}')
-    return top_n_speed
+    try:
+        top_n = int(input("Введите количество самолетов для вывода в топ N по скорости: "))
+        top_n_speed = sorted_by_speed(airplanes_country)[:top_n]
+        print(f'Топ {top_n} самолётов по скорости: {top_n_speed}')
+        return top_n_speed
+    except ValueError:
+        print('Значения введены неверно')
 
 def top_n_airplanes_altitude(airplanes_country) -> list:
-    top_n = int(input("Введите количество самолетов для вывода в топ N по высоте: "))
-    top_n_altitude = sorted_by_altitude(airplanes_country)[:top_n]
-    print(f'Топ {top_n} самолётов по скорости: {top_n_altitude}')
-    return top_n_altitude
+    try:
+        top_n = int(input("Введите количество самолетов для вывода в топ N по высоте: "))
+        top_n_altitude = sorted_by_altitude(airplanes_country)[:top_n]
+        print(f'Топ {top_n} самолётов по высоте: {top_n_altitude}')
+        return top_n_altitude
+    except ValueError:
+        print('Значения введены неверно')
 
 def filter_by_registration_country(airplanes_country):
     filter_words = input("Введите названия стран для фильтрации по стране регистрации: ").lower()
@@ -50,7 +69,7 @@ def filter_by_registration_country(airplanes_country):
         filter_words = filter_words.split(', ')
         try:
             filtered_airplanes = list(filter(
-            lambda airplane: airplane['registration country'].lower() in filter_words,
+            lambda airplane: airplane['registration_country'].lower() in filter_words,
             airplanes_country))
             if not filtered_airplanes:
                 raise TypeError
@@ -82,7 +101,7 @@ def filter_by_altitude(airplanes_country):
 
 
 # airplanes_in_country()
-filter_by_altitude(airplanes_in_country())
+# filter_by_altitude(airplanes_in_country())
 
 
 
