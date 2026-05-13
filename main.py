@@ -18,19 +18,20 @@ if __name__ == "__main__":
     # print("Записываем информацию в тот же или другой JSON файл?")
     # JsonFileWorkAirplanes(path_to_json()).add_airplane_to_file(b)
 
-    print("Создаём объект самолёт класса AirplaneData")
+    print('Создаём 3 объекта класса Самолёт')
+    print("Создаём 1-й объект самолёт класса AirplaneData")
     airplane1 = AirplaneData("99999", "Canada", "AWERTU", 300.0, 8000.0, False)
     print(airplane1.airplane_to_dict())
     print("Записываем его в выбранный JSON файл")
     JsonFileWorkAirplane(path_to_json()).add_airplane_to_file(airplane1)
 
-    print("Создаём объект самолёт класса AirplaneData")
+    print("Создаём 2-й объект самолёт класса AirplaneData")
     airplane2 = AirplaneData("55555", "Estonia", "QWERTY", 350.0, 9000.0, False)
     print(airplane2.airplane_to_dict())
     print("Записываем его в выбранный JSON файл")
     JsonFileWorkAirplane(path_to_json()).add_airplane_to_file(airplane2)
 
-    print("Создаём объект самолёт класса AirplaneDate")
+    print("Создаём 3-й объект самолёт класса AirplaneDate")
     airplane3 = AirplaneData("77777", "Latvia", "AAAAA", 0.0, 10.0, True)
     print(airplane3.airplane_to_dict())
     print("Записываем его в выбранный JSON файл")
@@ -50,8 +51,8 @@ if __name__ == "__main__":
     print(f"Удаляем из JSON файла самолёт ID: {id_to_delete}\n")
     JsonFileWorkAirplane(path_to_json()).del_airplane_info_from_file(id_to_delete)
 
-    print("Удаляем из JSON файла несуществующий самолёт\n")
-    JsonFileWorkAirplane(path_to_json()).del_airplane_info_from_file("777")
+    # print("Удаляем из JSON файла несуществующий самолёт\n")
+    # JsonFileWorkAirplane(path_to_json()).del_airplane_info_from_file("777")
 
     print("Выводим ТОП самолётов по скорости\n")
     top_n_airplanes_speed(a)
