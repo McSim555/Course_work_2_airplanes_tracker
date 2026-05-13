@@ -45,6 +45,7 @@ class AirplaneData():
             else:
                 print('Самолёты на одинаковой высоте')
                 return [self, other]
+
     @property
     def on_ground_status(self):
         return self.__on_ground_status
