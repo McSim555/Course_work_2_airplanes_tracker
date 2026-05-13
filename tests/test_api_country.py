@@ -1,6 +1,8 @@
-from src.api_country import ApiDataCountry
-from unittest.mock import patch, mock_open, MagicMock
+from unittest.mock import MagicMock, mock_open, patch
+
 from src.api_airplane import ApiDataAirplane
+from src.api_country import ApiDataCountry
+
 
 @patch("requests.get")
 def test_get_data_country(mock_get):
@@ -20,16 +22,11 @@ def test_get_data_country(mock_get):
             "addresstype": "country",  # опечатка сохранена как в оригинале
             "name": "Canada",
             "display_name": "Canada",
-            "boundingbox": [
-                "41.6765597",
-                "83.3362128",
-                "-141.0027500",
-                "-52.3237664"
-            ]
+            "boundingbox": ["41.6765597", "83.3362128", "-141.0027500", "-52.3237664"],
         }
     ]
 
-    result = ApiDataCountry('XXX').get_data()
+    result = ApiDataCountry("XXX").get_data()
     expected = ["41.6765597", "83.3362128", "-141.0027500", "-52.3237664"]
     assert result == expected
 
