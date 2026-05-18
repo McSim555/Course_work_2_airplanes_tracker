@@ -1,0 +1,624 @@
+{
+  "airplanes": [
+    {
+      "ID": "86d996",
+      "call_sign": "JAL77   ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 6.94,
+        "altitude": null,
+        "on_ground_status": true
+      }
+    },
+    {
+      "ID": "c080dd",
+      "call_sign": "ACA7    ",
+      "registration_country": "Canada",
+      "flight_parameters": {
+        "ground_speed": 220.41,
+        "altitude": 12542.52,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "484499",
+      "call_sign": "GJW29LO ",
+      "registration_country": "Kingdom of the Netherlands",
+      "flight_parameters": {
+        "ground_speed": 240.48,
+        "altitude": 12382.5,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "75855b",
+      "call_sign": "PAL118  ",
+      "registration_country": "Philippines",
+      "flight_parameters": {
+        "ground_speed": 267.63,
+        "altitude": 11445.24,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "aa4230",
+      "call_sign": "GTI8527 ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 188.89,
+        "altitude": 4168.14,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "86d928",
+      "call_sign": "ANA813  ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 240.56,
+        "altitude": 12420.6,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "7584fc",
+      "call_sign": "PAL423  ",
+      "registration_country": "Philippines",
+      "flight_parameters": {
+        "ground_speed": 3.34,
+        "altitude": null,
+        "on_ground_status": true
+      }
+    },
+    {
+      "ID": "a88ad4",
+      "call_sign": "N65EQ   ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 245.96,
+        "altitude": 13220.7,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "781c2d",
+      "call_sign": "CSC3838 ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 237.51,
+        "altitude": 12313.92,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "a95ca4",
+      "call_sign": "GTI8609 ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 249.55,
+        "altitude": 9768.84,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "abed10",
+      "call_sign": "FDX90   ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 248.61,
+        "altitude": 9037.32,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "780a97",
+      "call_sign": "CPA883  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 243.07,
+        "altitude": 11079.48,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "a31a96",
+      "call_sign": "UAL771  ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 241.9,
+        "altitude": 11681.46,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "ac1fdb",
+      "call_sign": "N880WT  ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 264.68,
+        "altitude": 13251.18,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "a1fcc5",
+      "call_sign": "UAL853  ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 240.43,
+        "altitude": 11102.34,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8964a7",
+      "call_sign": "UAE313  ",
+      "registration_country": "United Arab Emirates",
+      "flight_parameters": {
+        "ground_speed": 246.45,
+        "altitude": 10111.74,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "86da1e",
+      "call_sign": "JAL79   ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 245.63,
+        "altitude": 10500.36,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8881ab",
+      "call_sign": "VJC821  ",
+      "registration_country": "Viet Nam",
+      "flight_parameters": {
+        "ground_speed": 192,
+        "altitude": 5097.78,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "899094",
+      "call_sign": "EVA026  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 295.59,
+        "altitude": 11262.36,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "89901e",
+      "call_sign": "",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 283.72,
+        "altitude": 9982.2,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "780201",
+      "call_sign": "CPA865  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 242.43,
+        "altitude": 11140.44,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "89901b",
+      "call_sign": "CAL032  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 275.95,
+        "altitude": 9951.72,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "89901c",
+      "call_sign": "CAL004  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 289.74,
+        "altitude": 9959.34,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "87aace",
+      "call_sign": "DENKI002",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 10.29,
+        "altitude": null,
+        "on_ground_status": true
+      }
+    },
+    {
+      "ID": "8881f3",
+      "call_sign": "VJC978  ",
+      "registration_country": "Viet Nam",
+      "flight_parameters": {
+        "ground_speed": 184.86,
+        "altitude": 8244.84,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "750479",
+      "call_sign": "XAX523  ",
+      "registration_country": "Malaysia",
+      "flight_parameters": {
+        "ground_speed": 217.88,
+        "altitude": 10942.32,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "89916d",
+      "call_sign": "CAL021  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 243.24,
+        "altitude": 12306.3,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "89912c",
+      "call_sign": "EVA023  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 246.11,
+        "altitude": 11711.94,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "ac05b3",
+      "call_sign": "FDX5090 ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 236.82,
+        "altitude": 10081.26,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8990a6",
+      "call_sign": "CAL5137 ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 240.7,
+        "altitude": 10507.98,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "4241af",
+      "call_sign": "VPCPY   ",
+      "registration_country": "United Kingdom",
+      "flight_parameters": {
+        "ground_speed": 220.44,
+        "altitude": 12451.08,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "86dc60",
+      "call_sign": "SJO444  ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 239.26,
+        "altitude": 11437.62,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "71c043",
+      "call_sign": "KAL277  ",
+      "registration_country": "Republic of Korea",
+      "flight_parameters": {
+        "ground_speed": 213.19,
+        "altitude": 7056.12,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "a2061e",
+      "call_sign": "UAL805  ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 242.97,
+        "altitude": 11689.08,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "899139",
+      "call_sign": "EVA049  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 236.6,
+        "altitude": 12557.76,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "a2e014",
+      "call_sign": "UAL877  ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 241.31,
+        "altitude": 10523.22,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "781738",
+      "call_sign": "CSN330  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 244.36,
+        "altitude": 10553.7,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "86dc9a",
+      "call_sign": "ANA885  ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 222.59,
+        "altitude": 12847.32,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8990c1",
+      "call_sign": "SJX025  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 245.95,
+        "altitude": 12275.82,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8990d5",
+      "call_sign": "EVA028  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 281.77,
+        "altitude": 9936.48,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8990d4",
+      "call_sign": "EVA016  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 287.31,
+        "altitude": 9997.44,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "71c285",
+      "call_sign": "KAL8373 ",
+      "registration_country": "Republic of Korea",
+      "flight_parameters": {
+        "ground_speed": 111.29,
+        "altitude": 1158.24,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "7817b4",
+      "call_sign": "CSN327  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 257.05,
+        "altitude": 9639.3,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8991e7",
+      "call_sign": "SJX012  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 286.48,
+        "altitude": 11902.44,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "8991e6",
+      "call_sign": "SJX031  ",
+      "registration_country": "Taiwan",
+      "flight_parameters": {
+        "ground_speed": 242.51,
+        "altitude": 11666.22,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "71c359",
+      "call_sign": "AAR211  ",
+      "registration_country": "Republic of Korea",
+      "flight_parameters": {
+        "ground_speed": 235.75,
+        "altitude": 12306.3,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "86e4fc",
+      "call_sign": "JAL33   ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 242.96,
+        "altitude": 11170.92,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "abd6c6",
+      "call_sign": "FDX5924 ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 0,
+        "altitude": null,
+        "on_ground_status": true
+      }
+    },
+    {
+      "ID": "71be24",
+      "call_sign": "KAL8255 ",
+      "registration_country": "Republic of Korea",
+      "flight_parameters": {
+        "ground_speed": 201.66,
+        "altitude": 4389.12,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "a2551a",
+      "call_sign": "UAL821  ",
+      "registration_country": "United States",
+      "flight_parameters": {
+        "ground_speed": 259.1,
+        "altitude": 10850.88,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "789215",
+      "call_sign": "CPA875  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 235.75,
+        "altitude": 11910.06,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "86d538",
+      "call_sign": "SJO410  ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 233.68,
+        "altitude": 11689.08,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "86e866",
+      "call_sign": "ANA877  ",
+      "registration_country": "Japan",
+      "flight_parameters": {
+        "ground_speed": 247.8,
+        "altitude": 12420.6,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "78924b",
+      "call_sign": "CPA427  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 242.26,
+        "altitude": 11391.9,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "78927c",
+      "call_sign": "CRK080  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 281.04,
+        "altitude": 11262.36,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "789293",
+      "call_sign": "HKE623  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 209.4,
+        "altitude": 11308.08,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "7807b2",
+      "call_sign": "CQH8516 ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 217.32,
+        "altitude": 9334.5,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "71bf94",
+      "call_sign": "AAR177  ",
+      "registration_country": "Republic of Korea",
+      "flight_parameters": {
+        "ground_speed": 201.83,
+        "altitude": 8183.88,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "7892a3",
+      "call_sign": "HKE629  ",
+      "registration_country": "China",
+      "flight_parameters": {
+        "ground_speed": 0.77,
+        "altitude": null,
+        "on_ground_status": true
+      }
+    },
+    {
+      "ID": "71c746",
+      "call_sign": "KAL752  ",
+      "registration_country": "Republic of Korea",
+      "flight_parameters": {
+        "ground_speed": 5.66,
+        "altitude": null,
+        "on_ground_status": true
+      }
+    },
+    {
+      "ID": "99999",
+      "call_sign": "AWERTU",
+      "registration_country": "Canada",
+      "flight_parameters": {
+        "ground_speed": 300.0,
+        "altitude": 8000.0,
+        "on_ground_status": false
+      }
+    },
+    {
+      "ID": "77777",
+      "call_sign": "AAAAA",
+      "registration_country": "Latvia",
+      "flight_parameters": {
+        "ground_speed": 0.0,
+        "altitude": 10.0,
+        "on_ground_status": true
+      }
+    }
+  ]
+}
